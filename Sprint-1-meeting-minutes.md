@@ -1,5 +1,3 @@
-Sprint 1 meeting minutes - Jobs2Finesse-soen341project2023
-
 Location: Concordia University Webster Library, 4th floor
 
 Date: January 31, 2023
