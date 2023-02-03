@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/103603707/216669962-4e193390-b038-4f58-a99a-3ad20f0002f8.png)
+[Sprint 1 meeting minutes.pdf](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/files/10581779/Sprint.1.meeting.minutes.pdf)
