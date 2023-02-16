@@ -4,4 +4,4 @@ Welcome to the Jobs2Finesse-soen341project2023 wiki!
 
 [Sprint 1 : User Stories](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-1:-User-Stories)
 
-[Sprint 2: User Stories] (https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-2:-User-Stories)
+[Sprint 2: User Stories](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-2:-User-Stories) 
