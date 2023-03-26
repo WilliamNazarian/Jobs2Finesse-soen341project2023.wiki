@@ -1,3 +1,3 @@
-[User Story #9](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/issues/10) As an employer, I want to be able to add and manage job postings on the website and get information from the system because i want to be able to make changes and follow up with my existing job posting.
+[User Story #7](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/issues/8) As an employer, I want to be able to add and manage job postings on the website and get information from the system because i want to be able to make changes and follow up with my existing job posting.
 
 [User Story #10](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/issues/11) As a student, I want to be able to receive information from the system because i want to receive updates on jobs that i have applied for. (notifications when i get a job interview)
