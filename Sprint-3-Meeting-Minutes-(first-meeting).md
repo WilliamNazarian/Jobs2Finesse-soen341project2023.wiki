@@ -14,4 +14,4 @@ Agenda: -Follow up with the team regarding the tasks given to each member - Disc
 
 Discussion: All of the new job postings and applications are functionnal. The database and frontend and backend are well connected.
 
-Next Meeting: 12/03/2023
+Next Meeting: 20/03/2023
