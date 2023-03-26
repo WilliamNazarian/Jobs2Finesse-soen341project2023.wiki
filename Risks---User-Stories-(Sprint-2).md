@@ -1,4 +1,4 @@
-Risks related to User story #7:
+Risks related to User story #6:
 * Employers might try to add the same job posting multiple times.
 Counter measures:
 1. Check if the names and descriptions are the same, and trying to add a specific ID to each job posting. If these parameters are all the same, notify the employer that the job posting at hand has already been added before. 
