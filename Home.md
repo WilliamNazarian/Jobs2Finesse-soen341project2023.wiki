@@ -17,3 +17,5 @@ Welcome to the Jobs2Finesse-soen341project2023 wiki!
 [Milestones](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Milestones)
 
 [User Story: Points Allocation](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/User-Story:-Points-Allocation)
+
+[Sprint 3 Meeting Minutes (first meeting)](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-3-Meeting-Minutes-(first-meeting))
