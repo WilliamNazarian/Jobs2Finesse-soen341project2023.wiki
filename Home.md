@@ -13,3 +13,5 @@ Welcome to the Jobs2Finesse-soen341project2023 wiki!
 [Risk User Stories (Sprint 2)](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Risks---User-Stories-(Sprint-2))
 
 [Sprint 3: User Stories](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-3:-User-Stories)
+
+[Milestones](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Milestones)
