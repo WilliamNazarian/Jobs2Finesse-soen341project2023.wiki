@@ -41,7 +41,7 @@ Impact:
 A student could lose or make a typo in important information, for example a phone number a company might reach out to them with.
 Probability: High
 
-* A student registered change could not alert the employer, handing them expired or invalid data. Counter measures:
+* A students registered change could not alert the employer, handing them expired or invalid data. Counter measures:
 
 1. A pop-up displaying the changed aspects of a students profile could alert an employer whilst reviewing a case.
 2. If an employer confirms an interview with a student, an email could be sent in order to display the changes in the students profile (only important information such as; contact email, contact phone number, home address, etc.)
