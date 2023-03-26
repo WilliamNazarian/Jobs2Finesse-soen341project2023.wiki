@@ -15,3 +15,5 @@ Welcome to the Jobs2Finesse-soen341project2023 wiki!
 [Sprint 3: User Stories](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-3:-User-Stories)
 
 [Milestones](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Milestones)
+
+[User Story: Points Allocation](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/User-Story:-Points-Allocation)
