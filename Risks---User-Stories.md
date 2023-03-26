@@ -29,3 +29,40 @@ Counter measures:
 Impact:
 This will make a student's job search process harder and will discourage them from using our website as they will find multiple irrelevant job postings.
 Probability: Very High
+
+
+Risks related to User story #6:
+
+* A student may accidentally change a specific aspect. Counter measures:
+
+1. A choice prompt could ask user to verify whether they want their changes to be saved permanently, alerting them that there are changes to be registered onto the system.
+2. A prompt displaying the changes done to certain aspects (before and after) with a confirmation button, in order to confirm the validity of the change.
+Impact:
+A student could lose or make a typo in important information, for example a phone number a company might reach out to them with.
+Probability: High
+
+* A student registered change could not alert the employer, handing them expired or invalid data. Counter measures:
+
+1. A pop-up displaying the changed aspects of a students profile could alert an employer whilst reviewing a case.
+2. If an employer confirms an interview with a student, an email could be sent in order to display the changes in the students profile (only important information such as; contact email, contact phone number, home address, etc.)
+Impact:
+An employer could be mislead by a change that they hadn't noticed prior to the profile update.
+Probability: mild.
+
+Risks related to User story #10:
+
+* A student could only be notified of a job posting update in application. Counter measures:
+
+1. Automate an email response directly connected to the job posting status updates. When an employer either denies or approves an interview, an email is directly sent to the users log-in email address. 
+2. Include a link that transfers the user from the email to web application to view the status of their job application. 
+Impact: 
+Students would have to check in on the application for their updates, prompting them to log on every day.
+Probability: Mild
+
+* A student could not be able find the appropriate email notification in their main inbox folder. Counter measures:
+
+1. Set-up a reminder to whitelist the applications contact email, to ensure that nothing ends up forgotten in spam or junk.
+2. To ensure that the email used is an appropriate one, meaning it can receive emails from the web application, set-up a verification email when first signing up. Prompting the user to go and find the correct email to further their use of the web services.
+Impact: 
+Students could not notice the notification email, due to system complications.
+Probability: High
