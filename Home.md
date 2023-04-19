@@ -21,3 +21,5 @@ Welcome to the Jobs2Finesse-soen341project2023 wiki!
 [Sprint 3 Meeting Minutes (first meeting)](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-3-Meeting-Minutes-(first-meeting))
 
 [Sprint 3 Meeting Minutes (second meeting)](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-3-meeting-minutes-(second-meeting))
+
+[Sprint 4 Meeting Minutes (first meeting)](https://github.com/WilliamNazarian/Jobs2Finesse-soen341project2023/wiki/Sprint-4-Meeting-Minutes-(First-Meeting))
